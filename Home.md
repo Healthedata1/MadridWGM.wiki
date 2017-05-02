@@ -1,0 +1,19 @@
+## Madrid OO Schedule:
+
+*Tentative OO FHIR Agenda for Madrid*
+
+
+- *TUE Q4*: FHIR Trackers/Block Vote (see GForge)
+
+- *WED Q1*: AP reporting using DR, [DR examples (GF#12240)](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12240)?
+
+- *WED Q2*: Specimen definition review
+
+- *WED Q3 (OO/PC/FHIR JT)*: [GF#12966](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12966) ,[GF#12673](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12673), ProcedureRequest/ ReferralRequest[13196](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=13196)  (Defer to PC for other topics)
+
+- *WED Q4*:  [GF#10170](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=10170) Device/Device Definition  (Jose to facilitate?)
+
+- *Thur Q1 (OO/CDS/PC JT)*:  SpecimenDefinition, Ordering Services, Device/Device Definition 
+
+- *Thur Q2 (OO/FHIR JT )*:  FHIR Planning, Observation and Patient Reported Data, Vision Rx,  LVID, [GF#12913](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12913)
+
