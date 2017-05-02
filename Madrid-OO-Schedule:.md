@@ -16,3 +16,13 @@
 
 - *Thur Q2 (OO/FHIR JT )*:  FHIR Planning, Observation and Patient Reported Data, Vision Rx,  LVID, [GF#12913](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12913)
 
+## Madrid PC Schedule:
+
+## Madrid FHIR-I Schedule:
+
+## Madrid Pharm Schedule:
+
+## Madrid PHER Schedule:
+
+
+
