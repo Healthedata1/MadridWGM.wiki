@@ -1,5 +1,3 @@
-## Madrid OO Schedule:
-
 *Tentative OO FHIR Agenda for Madrid*
 
 
