@@ -9,7 +9,8 @@
 
 - *WED Q2*: Specimen definition review
 
-- *WED Q3 (OO/PC/FHIR JT)*: [GF#12966](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12966) ,[GF#12673](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12673), ProcedureRequest/ ReferralRequest[13196](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=13196)  (Defer to PC for other topics)
+- *WED Q3 (OO/PC/FHIR JT)*:(Defer to PC for other topics) [GF#12966](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12966) ,[GF#12673](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12673), ProcedureRequest/ReferralRequest Boundaries- [13196](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=13196)
+
 
 - *WED Q4*:  [GF#10170](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=10170) Device/Device Definition  (Jose to facilitate?)
 
