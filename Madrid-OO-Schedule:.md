@@ -37,7 +37,7 @@ F Q1
 
 *Tentative Lloyd publishing Agenda for Madrid*
 
-Lunch Wed or Thurs
+Lunch Thurs
 
 
 
