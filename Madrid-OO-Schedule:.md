@@ -25,6 +25,20 @@
 *Tentative PHER  FHIR Agenda for Madrid*
 
 *Tentative Argonaut Agenda for Madrid*
+Lunch Wed or T Q3
+T, W, T, Q5
+F Q1 
+
+*Tentative Brian P Agenda for Madrid*
+
+Lunch Wed or T Q3
+T, W, T, Q5
+F Q1 
+
+*Tentative Lloyd publishing Agenda for Madrid*
+
+Lunch Wed or Thurs
+
 
 
 
