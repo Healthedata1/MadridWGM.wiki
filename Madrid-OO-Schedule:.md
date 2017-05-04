@@ -1,5 +1,15 @@
 *Tentative OO FHIR Agenda for Madrid*
 
+**Saturday – Thursday:**
+- Q1 = 10:00 AM – 11:30 PM
+- Q2 = 12:00 PM – 1:30 PM
+- Q3 = 2:45 PM – 4:00 PM
+- Q4 = 4:30 PM – 6:00 PM
+ 
+**Friday**
+- Q1 = 9:00 AM – 10:30 AM
+
+---
 
 - *TUE Q4*: FHIR Trackers/Block Vote (see GForge)
 
