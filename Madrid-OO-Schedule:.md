@@ -1,4 +1,4 @@
-*Tentative OO FHIR Agenda for Madrid*
+
 
 **Saturday – Thursday:**
 - Q1 = 10:00 AM – 11:30 PM
@@ -10,6 +10,7 @@
 - Q1 = 9:00 AM – 10:30 AM
 
 ---
+#### Tentative OO FHIR Agenda for Madrid*
 
 - *TUE Q4*: FHIR Trackers/Block Vote (see GForge)
 
@@ -27,17 +28,16 @@
 - *Thur Q2 (OO/FHIR JT )*:  FHIR Planning, Observation and Patient Reported Data (Me), Vision Rx (Lorraine),  LVID (Mel from Epic), [GF#12913](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12913)
 
 
-*Tentative PC FHIR Agenda for Madrid*
+#### Tentative PC FHIR Agenda for Madrid*
 
 - Tue Q2  FHIR-I  + PC
 
-*Tentative PHARM FHIR Agenda for Madrid*
+#### Tentative PHARM FHIR Agenda for Madrid*
 
-*Tentative FHIR-I FHIR Agenda for Madrid*
+#### Tentative FHIR-I FHIR Agenda for Madrid*
+#### Tentative PHER  FHIR Agenda for Madrid*
 
-*Tentative PHER  FHIR Agenda for Madrid*
-
-*PA FHIR Agenda for Madrid*
+#### PA FHIR Agenda for Madrid*
 
 - Tue Q1  (joint with FHIR-I)
  
