@@ -35,6 +35,43 @@
 #### Tentative PHARM FHIR Agenda for Madrid*
 
 #### Tentative FHIR-I FHIR Agenda for Madrid*
+
+- Tue Q5 publishing agenda
+
+Updates:
+
+- Board considering Doubling Issue OIDs Cost:  Issuing OID vs registering OIDs
+- Wayne, Chuck: strategic plan
+    1. Growth
+    1. $$$ sound
+    1. Push FHIR as fast as possible
+    1. Protect existing standards
+
+Topics:
+
+- IGs
+   - Make easier to use
+   - Align with Furore tools
+   - Swaggerize:  Shogan(aus) generate from CS?
+      - issues with authorization for making possible for every server to implement a swagger file
+      - good for documentation generation
+      - good for enduser discovery 
+      - possible for generation in other languages
+
+
+
+
+ 
+- Registries
+   - IHE interested in IG publishing
+   - Git repo for HL7 internal master Vocabulary all families.
+       - canonical xml serialize form
+       - affects fhir authoring process
+       - questions around policy
+
+- Tools
+- Processes
+
 #### Tentative PHER  FHIR Agenda for Madrid*
 
 #### PA FHIR Agenda for Madrid*
