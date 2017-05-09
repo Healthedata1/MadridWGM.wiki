@@ -61,11 +61,24 @@ priorities
 
     speak with Jim Case  and Mike re the mapping of PID 35 to FHIR.
 
-    .animal.species --> PID-35 Taxonomic Classification Code (CWE) 01539   (e.g. species and/or breed) 
+    .animal.species --> PID-35 Taxonomic Classification Code (CWE) 01539   (e.g. species and/or breed)  
+
+example:  'Canine', 'Labrador Retriever'
 
     .animal.species --> PID-37 Strain (ST) 01541  ???
+example:  'dekalb xyz'  ( broiler chicken strain)
 
     in v2 no species breed?  k9 ,  golden?
+
+- Tues Q3
+
+SOA scheduling on FHIR a.k.a  services services services
+
+Updates
+
+HP made a specification for gov
+
+
 
 
 *Tentative Argonaut Agenda for Madrid*
