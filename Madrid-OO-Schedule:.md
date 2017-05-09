@@ -36,18 +36,23 @@
 
 #### Tentative FHIR-I FHIR Agenda for Madrid*
 
-- Tue Q5 publishing agenda
+modeling as openEHR models
+create logical models
+create IG lab obs.
 
-Updates:
+Harmonization
 
-- Board considering Doubling Issue OIDs Cost:  Issuing OID vs registering OIDs
-- Wayne, Chuck: strategic plan
-    1. Growth
-    1. $$$ sound
-    1. Push FHIR as fast as possible
-    1. Protect existing standards
+July Thing in HSPC sponsored event.
 
 Topics:
+
+- IHE interested in IG publishing
+- Git repo for HL7 internal master Vocabulary all families.
+    - canonical xml serialize form
+    - affects fhir authoring process
+    - questions around policy
+- US dev days
+    - location tbd
 
 - IGs
    - Make easier to use
@@ -58,19 +63,37 @@ Topics:
       - good for enduser discovery 
       - possible for generation in other languages
 
-
-
-
- 
-- Registries
-   - IHE interested in IG publishing
-   - Git repo for HL7 internal master Vocabulary all families.
-       - canonical xml serialize form
-       - affects fhir authoring process
-       - questions around policy
-
+- Artifact Registries
+   - Dieterle's project not a dependency on our registry
+   - registry.fhir.org
+   - Furore is lead vendor
+        - scope
+            - conformance resources
+            - examples? -no more
+            - multiple versions?
+        - free for first year of funding
+        - international
+   - Push only
+   - Functions
+      - validate stuff
+      - subscription
+   - Time Frame: months
+   
 - Tools
+  - publishing igs
+   - when to upload to reg.fhir.org
+  - cgit - ideal ig should be in terms of logical content
+   - practical subset
+      1. Use Case
+      1. Set of SD
+      1. etc
+   - see example
+
 - Processes
+
+- Redo FM resources
+  - Charge item
+  - Item in Claim
 
 #### Tentative PHER  FHIR Agenda for Madrid*
 
