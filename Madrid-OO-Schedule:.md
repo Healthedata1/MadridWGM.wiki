@@ -29,11 +29,44 @@
 
 *Tentative PC FHIR Agenda for Madrid*
 
+- Tue Q2  FHIR-I  + PC
+
 *Tentative PHARM FHIR Agenda for Madrid*
 
 *Tentative FHIR-I FHIR Agenda for Madrid*
 
 *Tentative PHER  FHIR Agenda for Madrid*
+
+*PA FHIR Agenda for Madrid*
+
+- Tue Q1  (joint with FHIR-I)
+ 
+Tue Q1 -PA
+CHIP questions:
+-  New Resource - appropriate for ACO
+-  What to use for Insurance plans?
+
+Still need formal guides for FMM 4/5
+
+priorities
+
+1. directory resource
+1. scheduling resource
+    - Cooper working on both Argonaut and SOA so hope to feed off another.
+
+
+    Michael -epic,  Andrew - cerner
+
+    draft an infant newborn example for PA
+
+    speak with Jim Case  and Mike re the mapping of PID 35 to FHIR.
+
+    .animal.species --> PID-35 Taxonomic Classification Code (CWE) 01539   (e.g. species and/or breed) 
+
+    .animal.species --> PID-37 Strain (ST) 01541  ???
+
+    in v2 no species breed?  k9 ,  golden?
+
 
 *Tentative Argonaut Agenda for Madrid*
 Lunch Wed or T Q3
