@@ -25,6 +25,7 @@
 - *WED Q3 (OO/PC/FHIR JT)*:(Defer to PC for other topics) [GF#12966](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12966) ,[GF#12673](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12673), ProcedureRequest/ReferralRequest Boundaries- [13196](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=13196)
 
 
+
 - *WED Q4*:  [GF#10170](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=10170) Device/Device Definition  (Jose to facilitate)
 
 - *Thur Q1 (OO/CDS/PC JT)*:  SpecimenDefinition, Ordering Services, Device/Device Definition 
@@ -146,9 +147,22 @@ HP made a specification for gov
 
 
 *Tentative Argonaut Agenda for Madrid*
-Lunch Wed or T Q3
-T, W, T, Q5
-F Q1 
+Lunch Wed Scheduling Lunch notes:
+
+1. Brian P: reviewed other work:
+(Andrew, Cooper involved in both)
+   - HL7/SOA/OMG hssp
+      - templates for producing a scheduling service.
+   - DOD/VA efforts:  still in early stages (Jenni is on calls)
+
+1. Clarify use cases
+   - Need Case 0 as a separate use Case
+   - Separate case 1 into scheduling a service/procedure (e.g., School PE or an xray) a layer below scheduling a specialty ( e.g., Dermatologist).   vs a searching for a provider (e.g., Dr Smith)
+
+1. Next steps
+
+   - Create detailed interaction Diagrams.
+
 
 *Tentative Brian P Agenda for Madrid*
 
