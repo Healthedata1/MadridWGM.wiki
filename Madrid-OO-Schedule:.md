@@ -15,6 +15,10 @@
 - *TUE Q4*: FHIR Trackers/Block Vote (see GForge)
 
 - *WED Q1*: AP reporting using DR, [DR examples (GF#12240)](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12240)?
+  - 22638-1 	Pathology report comments [Interpretation] Narrative
+  - Todo  more diagrams of
+  - DR reports with inline elements and using Extensions
+  - Todo create the diagrams for micro examples comparing existing with proposed.
 
 - *WED Q2*: Specimen definition (Claude, Francois, Lorraine?)  review 
 
