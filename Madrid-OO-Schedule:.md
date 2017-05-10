@@ -28,6 +28,19 @@
 
 - *WED Q4*:  [GF#10170](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=10170) Device/Device Definition  (Jose to facilitate)
 
+Device definition questions
+
+profiles for type ( descriptive attributes and instance (identifying attributes)
+
+- Device Instance could point to a kind.
+
+- Need context/Use cases for moving things around in resource.
+
+- Add to notes instance vs definitional elements.
+
+- bantied idea of a udi string as an choice when referencing Devices.
+
+
 - *Thur Q1 (OO/CDS/PC JT)*:  SpecimenDefinition, Ordering Services, Device/Device Definition 
 
 - *Thur Q2 (OO/FHIR JT )*:  FHIR Planning, Observation and Patient Reported Data (Me), Vision Rx (Lorraine),  LVID (Mel from Epic), [GF#12913](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12913)
