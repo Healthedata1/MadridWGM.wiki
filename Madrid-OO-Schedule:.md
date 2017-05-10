@@ -43,7 +43,7 @@ profiles for type ( descriptive attributes and instance (identifying attributes)
 
 - *Thur Q1 (OO/CDS/PC JT)*:  SpecimenDefinition, Ordering Services, Device/Device Definition 
 
-- *Thur Q2 (OO/FHIR JT )*:  FHIR Planning, Observation and Patient Reported Data (Me), Vision Rx (Lorraine),  LVID (Mel from Epic), [GF#12913](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12913)
+- *Thur Q2 (OO/FHIR JT )*:  FHIR Planning, Observation and Patient Reported Data (Me), Vision Rx (Lorraine),  LVID (Mel from Epic), [GF#12913](http://gforge.hl7.org/gf/project/fhir/tracker/?action=TrackerItemEdit&tracker_item_id=12913) Add Media as an OO resource
 
 
 #### Tentative PC FHIR Agenda for Madrid*
