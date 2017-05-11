@@ -113,9 +113,7 @@ Topics:
   - Charge item
   - Item in Claim
 
-#### Tentative PHER  FHIR Agenda for Madrid*
-
-#### PA FHIR Agenda for Madrid*
+#### PA FHIR Agenda for Madrid
 
 - Tue Q1  (joint with FHIR-I)
  
@@ -177,15 +175,14 @@ Lunch Wed Scheduling Lunch notes:
    - Create detailed interaction Diagrams.
 
 
-*Tentative Brian P Agenda for Madrid*
+#### Other FHIR topics
 
-Lunch Wed or T Q3
-T, W, T, Q5
-F Q1 
+- change IGs to fhir/org
+- how to create logical model examples
+- connectathon 
+   - lastN
+   - patient access ask Labs to get involved.
 
-*Tentative Lloyd publishing Agenda for Madrid*
-
-Lunch Thurs
 
 
 
